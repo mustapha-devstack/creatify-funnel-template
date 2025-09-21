@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Next.js Premium Funnel Template
 
-## Getting Started
+A modern, eye-catching **Next.js funnel template** designed to help you launch and grow your product faster.  
+Built with **Tailwind CSS, Framer Motion, and Lucide Icons**, this template gives you everything you need to convert visitors into customers.  
 
-First, run the development server:
+---
 
+## ✨ Features
+- 🎨 **Modern Gradient Design** – Clean, vibrant, and customizable.  
+- 📱 **Fully Responsive** – Looks great on desktop, tablet, and mobile.  
+- ⚡ **Framer Motion Animations** – Smooth and professional transitions.  
+- 🌌 **Floating Gradient Shapes** – Add depth and style to your funnel.  
+- 📑 **Multi-section Layout** – Hero, Product, Lead Magnet, Contact, and Thank You pages included.  
+- 🖼️ **Image Mockups** – Showcase your product beautifully.  
+- 🧭 **Glassmorphic Navbar** – Stylish, responsive navigation.  
+
+---
+
+## 📂 Project Structure
+/landing
+Hero.tsx
+ProductPage.tsx
+LeadMagnet.tsx
+Contact.tsx
+Navbar.tsx
+ThankYou.tsx
+/public
+/bg
+hero-bg.jpg
+mockup.png
+/app
+page.tsx
+globals.css
+
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
 ```bash
+git clone https://github.com/mustapha-devstack/creatify-funnel-template.git
+cd creatify-funnel-template
+
+
+npm install
+# or
+yarn install
+
+
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --gradient-primary: linear-gradient(135deg, #6EE7B7, #3B82F6); /* green to blue */
+  --gradient-secondary: linear-gradient(135deg, #FDE68A, #F87171); /* yellow to red */
+  --gradient-accent: linear-gradient(135deg, #A78BFA, #F472B6); /* purple to pink */
+  
+  --text-primary: #111111;
+  --text-secondary: #333333;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
 }
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Utility for gradient backgrounds */
+.bg-gradient-primary {
+  background: var(--gradient-primary);
+}
+
+.bg-gradient-secondary {
+  background: var(--gradient-secondary);
+}
+
+.bg-gradient-accent {
+  background: var(--gradient-accent);
+}
+
+.text-gradient-primary {
+  background: linear-gradient(90deg, #3B82F6, #8B5CF6);
+  -webkit-background-clip: text; /* Safari/Chrome */
+  background-clip: text;         /* Standard */
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+
+
+
+html, body, #__next {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Glass navbar */
+.nav-glass {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+/* Hero background image */
+.hero-bg {
+  background-image: url('/bg/hero-bg.jpg'); /* Replace with your actual image in /public */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
